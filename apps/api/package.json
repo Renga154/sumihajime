@@ -26,6 +26,6 @@
     "@types/node": "^22.10.5",
     "miniflare": "^4.20250906.0",
     "vitest": "^3.2.0",
-    "wrangler": "^4.40.0"
+    "wrangler": "^4.173.1"
   }
 }
